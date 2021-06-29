@@ -30,7 +30,7 @@
 
 ## My Kitchen
 - Render all favorites logged in user adds to "My Kitchen"
-    - `/mykitchen/:userId`
+    - `/mykitchen`
 
 ## Search
 - Render all queried macthes to inputted keyword
@@ -38,6 +38,6 @@
 
 ## Settings
 - Render user info inputted from account creation
-    - `/settings/:userId`
+    - `/settings`
 - Render page to edit info inputted from account creation
-    - `/settings/:userId/edit`
+    - `/settings/edit`
