@@ -2,7 +2,7 @@
 - GET `/api/home`
 
 ## My Kitchen
-- GET `/api/mykitchen/<int:userId>`
+- GET `/api/mykitchen`
 
 ## Recipes
 - GET `/api/recipes`
@@ -32,5 +32,5 @@
 - GET `/api/search`
 
 ## Settings
-- GET `/api/settings/<int:userId>`
-- PUT `/api/settings/<int:userId>/edit`
+- GET `/api/settings`
+- PUT `/api/settings/edit`
