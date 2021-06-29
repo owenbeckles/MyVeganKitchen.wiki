@@ -9,11 +9,11 @@
 - GET `/api/recipes/<name>`
 
 ## Blog
-- GET `/api/blog/<name>`
+- GET `/api/blog`
 - GET `/api/blog/<name>`
 
 ## Meal Pans
-- GET `/api/plans/<name>`
+- GET `/api/plans`
 - GET `/api/plans/<name>`
 
 ## Comments
