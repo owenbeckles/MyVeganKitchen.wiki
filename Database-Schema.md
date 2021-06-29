@@ -1,1 +1,1 @@
-![image](./Downloads/MyVeganKitchenSchema.png)
+![image](~/Downloads/MyVeganKitchenSchema.png)
