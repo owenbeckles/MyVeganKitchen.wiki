@@ -6,20 +6,14 @@
 
 ## Recipes
 - GET `/api/recipes`
-
-## Individual Recipes
 - GET `/api/recipes/<name>`
 
 ## Blog
 - GET `/api/blog/<name>`
-
-## Individual Blog Posts
 - GET `/api/blog/<name>`
 
 ## Meal Pans
 - GET `/api/plans/<name>`
-
-## Individual Meal Plans
 - GET `/api/plans/<name>`
 
 ## Comments
