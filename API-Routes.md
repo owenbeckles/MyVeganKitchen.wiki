@@ -1,5 +1,5 @@
 ## Homepage
-- GET `/api/home`
+- GET `/api/`
 
 ## My Kitchen
 - GET `/api/mykitchen`
