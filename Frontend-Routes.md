@@ -2,6 +2,14 @@
 - Render the homepage
     - `/`
 
+## Login
+- Render sign-in form
+    - `/login`
+
+## Sign Up
+- Render sign-up form
+    - `/create`
+
 ## Recipes
 - Render all the recipes 
     - `/recipes`
