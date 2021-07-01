@@ -1,1 +1,1 @@
-![image](https://github.com/owenbeckles/MyVeganKitchen/blob/master/images/MVCDatabase.png)
+![image](https://github.com/owenbeckles/MyVeganKitchen/blob/master/images/MVCDatabaseSchema.png)
