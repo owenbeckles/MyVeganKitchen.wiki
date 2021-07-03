@@ -6,25 +6,25 @@
 
 ## Recipes
 - GET `/api/recipes`
-- GET `/api/recipes/<name>`
+- GET `/api/recipes/<int:id>`
 
 ## Blog
 - GET `/api/blog`
-- GET `/api/blog/<name>`
+- GET `/api/blog/<int:id>`
 
 ## Meal Pans
 - GET `/api/plans`
-- GET `/api/plans/<name>`
+- GET `/api/plans/<int:id>`
 
 ## Comments
-- GET `/api/recipes/<name>`
-- POST `/api/recipes/<name>`
-- PUT `/api/recipes/<name>`
-- DELETE `/api/recipes/<name>`
+- GET `/api/recipes/<int:id>`
+- POST `/api/recipes/<int:id>`
+- PUT `/api/recipes/<int:id>`
+- DELETE `/api/recipes/<int:id>`
 
 ## Search
 - GET `/api/search`
 
 ## Settings
-- GET `/api/settings`
-- PUT `/api/settings/edit`
+- GET `/api/settings/<int:id>`
+- PUT `/api/settings/<int:id>/edit`
