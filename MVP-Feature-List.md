@@ -10,7 +10,7 @@
 - Logged in users can post blog posts about their favorite superfood
 
 ## Search
-- Users can search through recipes, meal plans, or blog posts by entering keywords
+- Users can search through recipes by entering keywords
 
 ## Dark Mode
 - Users can switch to dark mode, which changes the color scheme of the entire site to a darker background with lighter text
